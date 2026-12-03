@@ -37,8 +37,8 @@ Gunakan panduan ini untuk memilih keluarga komponen yang sesuai dengan tugas pen
 
 | Kebutuhan pengguna | Komponen yang bisa dipilih |
 | --- | --- |
-| Menampilkan pesan ringkas atau status | Alert, Message, Badge |
-| Menampilkan konfirmasi atau pembaruan sementara | Toast |
+| Menampilkan pesan ringkas atau status | Alert, Badge |
+| Menampilkan konfirmasi atau pembaruan sementara | Sonner (Toast) |
 | Menunjukkan progres proses | Progress |
 | Menunjukkan aktivitas atau bentuk konten yang sedang dimuat | Spinner, Skeleton |
 | Menjelaskan kontrol saat dibutuhkan | Tooltip, Hover Card |
@@ -64,7 +64,6 @@ Gunakan panduan ini untuk memilih keluarga komponen yang sesuai dengan tugas pen
 | Menelusuri rangkaian item visual | Carousel |
 | Menampilkan grafik | Chart |
 | Menampilkan pratinjau media dengan rasio tetap | Aspect Ratio |
-| Melampirkan atau menampilkan file | Attachment |
 
 ## Komponen khusus dan pendukung
 
@@ -72,14 +71,8 @@ Cek dokumentasi tiap komponen untuk memahami pola interaksinya sebelum memilih.
 
 | Komponen | Peran dalam UX |
 | --- | --- |
-| Bubble | Menampilkan pesan singkat atau bagian percakapan |
-| Code Block | Menampilkan kode untuk dibaca atau disalin |
 | Direction | Mengatur atau menunjukkan arah teks dan layout |
-| Marker | Menandai bagian tertentu dalam konten |
-| Message Scroller | Menampilkan rangkaian pesan yang dapat digulir |
-| Questionnaire | Memandu pengguna melalui serangkaian pertanyaan |
 | Resizable | Memungkinkan pengguna mengatur lebar atau tinggi panel bersebelahan |
-| Trace | Menampilkan jejak atau rangkaian terstruktur untuk diperiksa |
 
 ## Pertanyaan tinjauan
 
